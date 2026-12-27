@@ -62,3 +62,4 @@ Create one saved profile per gateway on day one and never edit it in a hurry. Th
 FortiClient is a trademark of Fortinet, Inc. This page is an independent write up about the Windows client and is not affiliated with or endorsed by Fortinet. Behaviour of any VPN client depends on the gateway configuration applied by the organisation.
 
 <!-- m:77e7b42591 -->
+
